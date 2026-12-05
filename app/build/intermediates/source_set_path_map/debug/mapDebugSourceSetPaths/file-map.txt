@@ -1,0 +1,7 @@
+com.skinroutine.app-pngs-0 /Users/yogesh/Downloads/SkinRoutine/app/build/generated/res/pngs/debug
+com.skinroutine.app-resValues-1 /Users/yogesh/Downloads/SkinRoutine/app/build/generated/res/resValues/debug
+com.skinroutine.app-packageDebugResources-2 /Users/yogesh/Downloads/SkinRoutine/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.skinroutine.app-packageDebugResources-3 /Users/yogesh/Downloads/SkinRoutine/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.skinroutine.app-debug-4 /Users/yogesh/Downloads/SkinRoutine/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.skinroutine.app-debug-5 /Users/yogesh/Downloads/SkinRoutine/app/src/debug/res
+com.skinroutine.app-main-6 /Users/yogesh/Downloads/SkinRoutine/app/src/main/res
